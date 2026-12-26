@@ -5,7 +5,8 @@ import React, { useEffect, useState } from 'react';
 // asks for no CORS permission. Replacing this with a full URL on another host is
 // what turns the same fetch into a cross-origin request.
 // const FEED_URL = "/posts.json";
-const FEED_URL = '/posts.json';
+// 56.228.99.59 : l'Elastic IP de l'instance (section 7.1). À remplacer par la tienne si tu refais le lab.
+const FEED_URL = 'http://56.228.99.59/posts';
 
 function PostCard({ post }) {
   return (
